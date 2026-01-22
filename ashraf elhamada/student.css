@@ -1,0 +1,116 @@
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 250px;
+  background-color: #004080;
+  padding: 0;
+  color: #fff;
+}
+.sidebar h2 {
+  background-color: #003366;
+  padding: 15px 20px;
+  margin: 0;
+  font-size: 18px;
+  border-bottom: 1px solid #002850;
+}
+.sidebar a {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-bottom: 1px solid #003d66;
+  transition: background 0.3s ease-in-out;
+  font-size: 15px;
+}
+.sidebar a i {
+  margin-left: 10px;
+}
+.sidebar a:hover {
+  background-color: #0066cc;
+}
+.profile {
+  background-color: #eef3f7;
+  text-align: center;
+  padding: 20px 10px;
+  border-bottom: 1px solid #ccc;
+}
+.profile img {
+  width: 90px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+.profile button {
+  margin: 5px 3px;
+  padding: 6px 10px;
+  border: none;
+  background-color: #004080;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.profile button:hover {
+  background-color: #003060;
+}
+.main {
+  flex: 1;
+  padding: 30px 40px;
+  background-color: #fff;
+}
+.section-title {
+  color: #004080;
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  row-gap: 8px;
+  column-gap: 20px;
+}
+.info-grid div {
+  padding: 4px 0;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+table thead {
+  background-color: #d8e9fa;
+}
+#grades-section table tbody tr {
+  background-color: #e7ffe7;
+  background-color: #f3fff3;
+}
+#grades-section table tbody tr:hover {
+  background-color: #ccffcc;
+  background-color: #e1f8e1;
+}
+.contact {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}

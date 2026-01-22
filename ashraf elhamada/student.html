@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <title>بوابة الطالب</title>
+  <link rel="stylesheet" href="student.css">
+  <style>
+    #grades-section {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+    <h2>أكاديمية السلاب</h2>
+       <h2>نظام ابن الهيثم لادارة شئون الطلاب</h2>
+    <div class="profile">
+      <img src="student.jpg" alt="صورة الطالب">
+      <div>اشرف طه محمد حامد الحمادي</div>
+      <button>تغيير كلمة المرور</button>
+      <button>تسجيل الخروج</button>
+          <button>تغير اللغة</button>
+    </div>
+    
+      <h2>أكاديمية السلاب</h2>
+      <a href="#" onclick="showSection('main-info')"><i class="fas fa-id-card"></i> البيانات الأساسية</a>
+      <a href="#"><i class="fas fa-calendar-alt"></i> جدول الامتحانات</a>
+      <a href="#"><i class="fas fa-poll"></i> استبيان</a>
+      <a href="#"><i class="fas fa-user-times"></i> تقرير الغياب</a>
+      <a href="#"><i class="fas fa-exclamation-triangle"></i> الإنذارات الأكاديمية</a>
+      <a href="#"><i class="fas fa-table"></i> الجدول الدراسي</a>
+      <a href="#"><i class="fas fa-pen-nib"></i> التسجيل الأكاديمي</a>
+      <a href="#" onclick="showSection('grades-section')"><i class="fas fa-clipboard-check"></i> نتيجة المقررات</a>
+      <a href="#"><i class="fas fa-tasks"></i> تسجيل رغبات المقررات</a>
+      <a href="#"><i class="fas fa-briefcase"></i> التدريب الصيفي</a>
+      <a href="#"><i class="fas fa-file-alt"></i> استمارة التسجيل</a>
+      <a href="#"><i class="fas fa-envelope"></i> بريد النظام</a>
+      <a href="#"><i class="fas fa-user-shield"></i> نتيجة التربية العسكرية</a>
+    </div>
+
+    <div class="main">
+      
+
+      
+<div id="main-info">
+  <h3 class="section-title">البيانات الشخصية</h3>
+  <div class="info-grid">
+    <div>الاسم عربي:</div><div>اشرف طه محمد حامد الحمادي</div>
+    <div>الاسم انجليزي:</div><div>            </div>
+    <div>رقم الطالب:</div><div>241385</div>
+    <div>بلد الجنسية:</div><div>مصر</div>
+    <div>النوع:</div><div>ذكر</div>
+    <div>الديانة:</div><div>مسلم</div>
+    <div>تاريخ الميلاد:</div><div>14/04/2001</div>
+       <div>محل الميلاد:</div><div>منية النصر</div>
+    <div>الرقم القومي/جواز سفر:</div><div>30104141200237</div>
+    <div>تاريخ الاصدار:</div><div>.1.12.2</div>
+  </div>
+
+  <h3 class="section-title" style="margin-top: 30px;">بيانات العائلة</h3>
+  <div class="info-grid">
+    <div>اسم ولي امر:</div><div>غادة محمد رفعت محمود هاشم</div>
+    <div>الوظيفة:</div><div>ربه منزل</div>
+    <div>المدينة:</div><div>مصر</div>
+    <div>العنوان:</div><div>كفر ابو ذكري-شارع المقابر-منيه النصر</div>
+       <div>تليفون المنزل:</div><div></div>
+       <div>الموبايل:</div><div>01142523255</div>
+  </div>
+
+  <h3 class="section-title" style="margin-top: 30px;">بيانات المؤهل السابق</h3>
+  <div class="info-grid">
+    <div>المدرسة:</div><div>ميت الخولي مومن ثانويه عام</div>
+    <div>المؤهل:</div><div>ثانوي عام رياضه</div>
+    <div>سنة التخرج:</div><div>2018-2019</div>
+    <div>دور المؤهل:</div><div>الدور الأول</div>
+       <div>sat 1</div><div>                  sat 11</div>
+    <div>رقم الجلوس:</div><div>776701</div>
+       <div>رقم موافقة التنسيق</div><div>            تاريخ موافقة التنسيق</div>
+  </div>
+
+  <h3 class="section-title" style="margin-top: 30px;">في حالة التحويل الي كلية او معهد اخر</h3>
+  <div class="info-grid">
+    <div>الجهة المحول منها</div><div>كلية هندسة جامعة بور سعيدٍ</div>
+    <div>سنة الالتحاق</div><div>---</div>
+  </div>
+</div>
+
+<div id="grades-section">
+        <h3 class="section-title">نتيجة المقررات</h3>
+        <table border="1" cellpadding="8" cellspacing="0" style="width: 100%; text-align: center; background-color: #fff;">
+          <thead style="background-color: #f0f0f0;">
+            <tr>
+              <th>م</th>
+              <th>كود المقرر</th>
+              <th>اسم المقرر</th>
+              <th>ساعات المقرر</th>
+              <th>المجموع</th>
+              <th>التقدير</th>
+              <th>عدد النقاط</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>ت ع 121</td><td>مقدمة في الحاسبات</td><td>3</td><td>65</td><td>c</td><td>1.50</td></tr>
+            <tr><td>2</td><td>ت ع 122</td><td>تصميم منطقي</td><td>3</td><td>72</td><td>C+</td><td>2.00</td></tr>
+            <tr><td>3</td><td>ت ع 123</td><td>هياكل البيانات</td><td>3</td><td>69</td><td>c</td><td>2.00</td></tr>
+            <tr><td>4</td><td>ت ع 124</td><td>اساسيات الوسائط</td><td>3</td><td>70</td><td>c</td><td>2.00</td></tr>
+            <tr><td>5</td><td>ت ع 125</td><td>احنمالات و احصاء</td><td>3</td><td>72</td><td>c+</td><td>1.50</td></tr>
+          </tbody>
+        </table>
+<p style="margin-top: 10px; font-weight: bold;">مجموع النقاط: 25.2 - المعدل التراكمي الفصلي: 2.5 - المعدل التراكمي: 1.95- إجمالي الساعات المكتسبة: 37</p>
+<div class="contact">المرشد الأكاديمي: بهاء طاهر شبانه | البريد الالكتروني: m.kazim.kh@gmail.com | السنة الدراسية: 2024-2025</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      document.getElementById('main-info').style.display = 'none';
+      document.getElementById('grades-section').style.display = 'none';
+      document.getElementById(sectionId).style.display = 'block';
+    }
+  </script>
+
+  <div id="no-data" style="display: none; padding: 20px; color: red; font-weight: bold; font-size: 18px;">
+    لا توجد بيانات لحين بدء العام الدراسي
+  </div>
+  <script>
+    function showSection(sectionId) {
+      document.getElementById('main-info').style.display = 'none';
+      document.getElementById('grades-section').style.display = 'none';
+      document.getElementById('no-data').style.display = 'none';
+
+      if (sectionId === 'grades-section') {
+        document.getElementById(sectionId).style.display = 'block';
+      } else if (sectionId === 'main-info') {
+        document.getElementById(sectionId).style.display = 'block';
+      } else {
+        document.getElementById('no-data').style.display = 'block';
+      }
+    }
+  </script>
+
+</body>
+</html>
